@@ -4,11 +4,13 @@
 On scroll event you need to join several elements from different containers and save responsive behavior.
 ![](http://i.imgur.com/okoPbN9.png)
 
+
 The result you expect:
 ![](http://i.imgur.com/Bf6ANMc.png)
 
-because it should change dynamically, you are not able to join needed elements in separate container.
-In this case set CSS for each elements needed to be replaced:
+
+Because it should change dynamically, you are not able to join needed elements in separate container.
+In this case set CSS for each elements needed to be joined:
 
 ```CSS
   position: fixed; // if it should be sticky
@@ -18,3 +20,18 @@ In this case set CSS for each elements needed to be replaced:
 
 If the width of nested containers responsive: 
 
+### Full screen:
+![](http://i.imgur.com/Bf6ANMc.png)
+
+### Tablet:
+![](http://i.imgur.com/XFpBJ1q.png)
+
+You can set width using jQuery on resize event:
+```javascript
+    $(window).resize(function () {
+// parent container: $('.grid-item.product-image').width();
+// replaced container: $('.mm_t5_scroll .grid-item .product-title')
+        $('.mm_t5_scroll .grid-item .product-title').css('width', $('.grid-item.product-image').width());
+    });
+```
+![](http://i.imgur.com/9qbOdVG.png)
