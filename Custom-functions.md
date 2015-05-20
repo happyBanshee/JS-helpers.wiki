@@ -33,3 +33,24 @@ The method is used for setting Actions. This method passws Actions data to Conte
 * `name` (string) (**mandatory**) - name of the Action (shoul be the same as in UI). (cfield)
 * `value` (int) (**mandatory**) - trackable value for the action. Usually is 1, but any value can be passed. Usually is used for purchase amount. (mandatory field)
 * `attr` (string) (**optinal**) -  additional value, could be used for filtering in UI reporting.
+
+### Simulate Event 
+Simulate element`s event using native javascript (no jQuery)
+```javascript
+var simulateEvent = function(elem, evt) {
+            var fireOnThis = document.querySelector(elem);
+            debugger;
+            if (document.createEvent) {
+                var evObj = document.createEvent('MouseEvents');
+                evObj.initEvent(evt, true, false);
+                fireOnThis.dispatchEvent(evObj);
+
+            } else if (document.createEventObject) {
+                var evObj = document.createEventObject();
+                fireOnThis.fireEvent('on' + evt, evObj);
+                if (navigator.userAgent.indexOf('MSIE 8.0') > -1) {
+                    fireOnThis[evt]();
+                }
+            }
+        };
+```
