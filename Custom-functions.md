@@ -34,7 +34,7 @@ The method is used for setting Actions. This method passws Actions data to Conte
 * `value` (int) (**mandatory**) - trackable value for the action. Usually is 1, but any value can be passed. Usually is used for purchase amount. (mandatory field)
 * `attr` (string) (**optinal**) -  additional value, could be used for filtering in UI reporting.
 
-### Simulate Event 
+### simulateEvent(elem, evt) 
 Simulate element`s event using native javascript (no jQuery)
 ```javascript
 var simulateEvent = function(elem, evt) {
