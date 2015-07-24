@@ -1,2 +1,4 @@
-//content manager
-`background: url(#$(ContentManager:banner_big_.png)!);`
+CSS
+`background: url(#$(ContentManager:FILE_NAME)!);`
+JS
+`#$(ContentManager:FILE_NAME)!`
