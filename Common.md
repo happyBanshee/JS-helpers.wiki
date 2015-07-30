@@ -23,3 +23,21 @@ var str = "Test+Test2",
     t = str.replace('Test','Best');
 ===> Best+Best2
 ```
+
+## Get key in  key-value array by value
+```javascript
+var getKeyByValue = function (arr, value) {
+            var keys = [];
+            for (var prop in arr) {
+                if (arr.hasOwnProperty(prop)) {
+                    if (arr[prop] === value)
+                        keys.push(prop);
+                }
+            }
+            return keys;
+        };
+```
+Call it: 
+```javascript
+var keys = getKeyByValue(arrayName, valueToFindBy)
+```
