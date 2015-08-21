@@ -45,3 +45,10 @@ var keys = getKeyByValue(arrayName, valueToFindBy)
 
 ## postmessage
 https://developer.mozilla.org/en-US/docs/Web/API/Window/postMessage
+
+## COnvert Date() milliseconds
+Let A be the amount of milliseconds. Then you have:
+
+seconds=(A/1000)%60
+minutes=(A/(1000*60))%60
+hours=(A/(1000*60*60))%24
