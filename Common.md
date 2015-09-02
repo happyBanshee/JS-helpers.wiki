@@ -53,3 +53,8 @@ seconds=(A/1000)%60
 minutes=(A/(1000*60))%60
 hours=(A/(1000*60*60))%24
 ```
+
+## Parse string to get only float digit
+```
+var regex = /\d+.\d+/;
+```
