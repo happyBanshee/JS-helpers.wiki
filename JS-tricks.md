@@ -39,11 +39,10 @@ You can set width using jQuery on resize event:
 ## Function Decorator
 ```javascript
  // decorate default lightbox show function
-        $("input.mohc_delivery_opt").change(function (origin) {
+       $("input.mohc_delivery_opt").change(function (origin) {
             return function () {
-                     // function body;
-                });
-                origin.apply(this, arguments);
-            }
-        }($("input.mohc_delivery_opt").change));
+                // function body;
+            };
+            origin.apply(this, arguments);
+    }($("input.mohc_delivery_opt").change));
 ```
