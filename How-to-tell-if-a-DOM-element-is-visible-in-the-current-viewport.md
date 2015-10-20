@@ -1,3 +1,4 @@
+## (tested: IE7+, iOS5+ Safari, Android2+, Blackberry, Opera Mobile, IE Mobile)
 ``` javascript 
 // element to detect
   var elem = $('.footer');
