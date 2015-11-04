@@ -46,3 +46,20 @@ You can set width using jQuery on resize event:
             origin.apply(this, arguments);
     }($("input.mohc_delivery_opt").change));
 ```
+
+
+## Serialize data
+```javascript
+  function checkIfNoSubmitParam(form) {
+        var serializedData = $(form).serialize();
+        var serializedDataReplaced = serializedData.replace(/\=/g, ':');
+        var serializedParams = serializedDataReplaced.split('&');
+        var emptyParams = serializedParams.filter(isNoParam);
+        debugger;
+
+
+        function isNoParam(val) {
+            return /\:$/.test(val);
+        }
+    }
+```
