@@ -45,6 +45,15 @@ You can set width using jQuery on resize event:
             };
             origin.apply(this, arguments);
     }($("input.mohc_delivery_opt").change));
+
+========
+
+ window.moment.locale = function (origin) {
+            return function (arguments) {
+                //return origin.apply(this, arguments);
+                return origin.apply(this, ['en-us']);
+            };
+        }(window.moment.locale);
 ```
 
 
