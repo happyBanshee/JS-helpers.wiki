@@ -54,3 +54,8 @@ var simulateEvent = function(elem, evt) {
             }
         };
 ```
+
+### Five seconds
+```javascript
+var FIVE_SECONDS = 5 / (24 * 60 * 60);
+```
